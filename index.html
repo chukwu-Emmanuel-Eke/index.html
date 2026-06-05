@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+body{
+    background: linear-gradient(130deg, blue, rgb(212, 2, 159), red); 
+    font-family:  Arial, Helvetica, sans-serif;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    margin: 0%;
+                }
+.form_container{
+    background-color: white;
+    background: (45deg, blue, rgb(212, 2, 159), red); 
+    height: 532px;
+    width: 600px;
+    margin: 10px;
+    padding: 50px;
+    
+}
+h2{
+    color: rgba(224, 2, 224, 0.8);
+    margin-left: 100px;
+}
+    label{
+     color: rgba(224, 2, 224, 0.8);
+     display: block;
+     padding: 20px;
+     margin-left: -20px;
+   }
+
+ input[placeholder="First"],
+ input[placeholder="Last"]{
+      width: 267px;
+      border: 1px solid rgba(224, 2, 224, 0.8);
+      padding: 5px;
+    }
+
+ input
+ input[type="text"],
+ input[type="email"]
+ {
+color: rgba(224, 2, 224, 0.8);
+width: 200px;
+padding: 5px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  border: 1px solid rgba(224, 2, 224, 0.8);
+ }
+ input[placeholder=""],
+ input[type="email"]
+ {
+color: rgba(224, 2, 224, 0.8);
+width: 550px;
+padding: 5px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  border: 1px solid rgba(224, 2, 224, 0.8);
+ }
+  .gender1_container{
+    border: 1px solid rgba(224, 2, 224, 0.8);
+    padding: 1px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-left: 10px;
+    width: 200px;
+    height: 80px;
+  }
+ 
+  .gender2_container{
+    border: 1px solid rgba(224, 2, 224, 0.8);
+    padding: 1px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-right: 50px;
+    width: 200px;
+    height: 80px;
+  }
+  
+  input[type="submit"]{
+    background-color: 1px solid rgba(224, 2, 224, 0.8);
+    display: block;
+     border: 1px solid rgba(224, 2, 224, 0.8);
+    padding: 1px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-right: 10px;
+    width: 300px;
+    height: 40px;
+    margin-top: 30px;
+    margin-left: 150px;
+    cursor: pointer;
+   background: linear-gradient(-130deg, blue, rgb(212, 2, 159), red);
+   color: white;
+  }
+   
+  input[type="submit"]:hover{
+      background: linear-gradient(140deg, blue, rgb(212, 2, 159), red);
+      box-shadow: 0 0 20px 20px (blue, rgb(212, 2, 159), red);
+    }
+   .free{
+      color: #0aad3b;
+      display: flex;
+      width: 70px;
+      height: 30px;
+      background-color:#9fcca5;
+      align-items: center;
+      justify-content: center;
+      margin-left: 580px;
+     }
+
+     .design1{
+        width: 100px;
+        height: 100px;
+              background: linear-gradient(-140deg, blue, rgb(212, 2, 159), red);
+              margin-top: -620px;
+              margin-left: -50px;
+              border-radius: 0px 30px 40px 50px;
+              box-shadow: 10px 10px 10px 0  blue;
+     }
+     .design2{
+        width: 35px;
+        height: 30px;
+              background: linear-gradient(140deg, blue, rgb(212, 2, 159), red);
+              margin-top: 50px;
+              margin-left: 615px;
+              border-radius: 30px 0px 40px 40px;
+              
+     }
+     .design3{
+        width: 90px;
+        height: 80px;
+              background: linear-gradient(140deg, blue, rgb(212, 2, 159), red);
+              margin-top: 378px;
+              margin-left: -50px;
+              border-radius: 20px 30px 40px 0;
+              box-shadow: 10px 10px 10px 0 blue;
+     }
+     .design4{
+        width: 100px;
+        height: 100px;
+              background: linear-gradient(-140deg, blue, rgb(212, 2, 159), red);
+              margin-top: -100px;
+              margin-left: 550px;
+              border-radius: 40px 30px 0px 50px;
+              box-shadow: -20px -20px 10px 0  blue;
+     }
+
+</style>
+<body>
+ <form>
+     <div class="form_container">
+          <h2>User Registeration Form</h2>
+           <div class="free">Free</div>
+           <label>Your name</label>
+           <input type="text" placeholder="First" required>
+           <input type="text" placeholder="Last" required>
+           <label>Email:</label>
+           <input type="email" required>
+           <label>Username:</label>
+           <input type="text" placeholder="" required>
+           <label>Gender:</label>
+           <div class="gender1_container">
+             <label>male</label> 
+             <input type="radio" name="gender" value="Male" required>
+           </div>
+           <div class="gender2_container">
+             <label>female</label>
+             <input type="radio" name="gender" value="feMale" required>
+          </div>
+         <input type="submit" value="register now">
+           <div class="design1"></div>
+           <div class="design2"></div>
+           <div class="design3"></div>
+           <div class="design4"></div>
+      </div>
+ </form>
+</body>
+</html>
